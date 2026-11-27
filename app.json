@@ -1,0 +1,26 @@
+{
+  "id": "tile38",
+  "recipe": "tile38-v1",
+  "version": "1.38.0.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-tile38#readme",
+  "official": "https://tile38.com/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Tile38",
+      "auth": "Tile38 contributors",
+      "descript": "Store and query geographic objects through the Tile38 HTTP or RESP interface.",
+      "important": "The service binds to the NAS loopback at port 19298. Geographic data persists in the app data directory.",
+      "release_note": "Initial TOS package for Tile38 1.38.0."
+    },
+    "zh-cn": {
+      "name": "Tile38",
+      "auth": "Tile38 贡献者",
+      "descript": "通过 Tile38 的 HTTP 或 RESP 接口存储和查询地理对象。",
+      "important": "默认监听 NAS 回环端口 19298。地理数据保存在应用数据目录。",
+      "release_note": "Tile38 1.38.0 的首个 TOS 安装包。"
+    }
+  }
+}
